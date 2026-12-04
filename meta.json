@@ -1,0 +1,53 @@
+{
+ "id": "w146",
+ "repo": "kagurawagonhifu",
+ "repository": "https://github.com/boku-kai/kagurawagonhifu",
+ "title": "神楽和琴秘譜",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Kagura_wagon_hifu.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Kagura_wagon_hifu.jpg",
+   "width": 3270,
+   "height": 2394,
+   "license": "Public domain",
+   "artist": "Japanese calligraphers of the Heian and Kamakura periods; I created the files",
+   "credit": "National Treasure writings (Japan)",
+   "description": "Earliest extant kagura song book; Heian period; National Treasure of Japan",
+   "date": "2012-03-18"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w146",
+   "title": "神楽和琴秘譜 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Kagura_wagon_hifu.jpg",
+   "credit": "Wikimedia Commons 「Kagura wagon hifu.jpg」 Japanese calligraphers of the Heian and Kamakura periods; I created the files / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w146/images/001.jpg",
+     "thumb": "books/cm-w146/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 3270,
+     "height": 2394,
+     "rect": [
+      0,
+      0,
+      3270,
+      2300
+     ]
+    }
+   ]
+  }
+ ]
+}
